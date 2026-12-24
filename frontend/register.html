@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Create account · Orbit</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body class="auth-page"><a class="brand auth-brand" href="./index.html"><span class="brand-mark">o</span> orbit<span
+            class="brand-dot">.</span></a>
+    <main class="auth-card"><a class="back-link" href="./index.html">← Back home</a>
+        <div class="auth-icon">✦</div>
+        <p class="eyebrow">MAKE YOURSELF AT HOME</p>
+        <h1>Your people are here.</h1>
+        <p class="muted">Create an account and make room for better conversations.</p>
+        <form id="register-form"><label for="display-name">Your name</label><input id="display-name" name="displayName"
+                placeholder="How should we call you?" autocomplete="name" maxlength="100" required><label
+                for="username">Username</label><input id="username" name="username" placeholder="e.g. alex_01"
+                autocomplete="username" minlength="3" maxlength="30" required><label for="email">Email
+                address</label><input id="email" name="email" type="email" placeholder="you@example.com"
+                autocomplete="email" required><label for="password">Password</label><input id="password" name="password"
+                type="password" placeholder="At least 8 characters" autocomplete="new-password" minlength="8"
+                required><button class="button primary full" type="submit">Create account <span>→</span></button>
+            <p class="form-message" role="status"></p>
+        </form>
+        <p class="auth-switch">Already have an account? <a href="./login.html">Log in</a></p>
+    </main>
+    <script src="./js/api.js" defer></script>
+    <script src="./js/auth.js" defer></script>
+</body>
+
+</html>
